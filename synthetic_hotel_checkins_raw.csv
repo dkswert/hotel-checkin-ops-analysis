@@ -1,0 +1,1016 @@
+booking_id,checkin_date,arrival_hour,channel,checkin_seconds,id_scan_retry,upsell_offered,upsell_accepted,upsell_revenue_usd
+BK-1752,2026-11-13,8,Front Desk,170.0,False,Breakfast,False,0.0
+BK-1519,2026-11-14,17,Front Desk,361.0,False,Breakfast,False,0.0
+BK-1210,2026-11-22,15,Front Desk,361.0,False,Breakfast,False,0.0
+BK-1611,2026-11-16,18,Front Desk,413.0,False,None,False,0.0
+BK-1914,2026-11-24,16,Mobile,64.0,False,Room Upgrade,False,0.0
+BK-1534,2026-11-22,12,Front Desk,7200.0,False,Late Checkout,False,0.0
+BK-1841,2026-11-07,14,Front Desk,256.0,False,Breakfast,False,0.0
+BK-1199,2026-11-23,14,Front Desk,255.0,False,None,False,0.0
+BK-1215,2026-11-30,16,Front Desk,406.0,False,Room Upgrade,True,55.0
+BK-1588,2026-11-26,15,Kiosk,74.0,False,Late Checkout,False,0.0
+BK-1594,2026-11-22,15,Front Desk,387.0,False,None,False,0.0
+BK-1429,2026-11-08,17,Front Desk,346.0,False,None,False,0.0
+BK-1547,2026-11-01,20,Front Desk,258.0,False,None,False,0.0
+BK-1597,2026-11-08,16,Kiosk,67.0,False,Late Checkout,False,0.0
+BK-1740,2026-11-23,22,Front Desk,261.0,False,None,False,0.0
+BK-1405,2026-11-14,16,Kiosk,73.0,False,Room Upgrade,False,0.0
+BK-1985,2026-11-06,14,Front Desk,274.0,False,Breakfast,False,0.0
+BK-1355,2026-11-01,18,Mobile,72.0,False,Room Upgrade,False,0.0
+BK-1666,2026-11-12,13,Front Desk,282.0,False,Breakfast,False,0.0
+BK-1823,2026-11-08,19,Front Desk,181.0,False,None,False,0.0
+BK-1753,2026-11-27,14,Kiosk,92.0,False,Room Upgrade,False,0.0
+BK-1139,2026-11-11,9,Front Desk,302.0,False,None,False,0.0
+BK-1256,2026-11-27,16,Kiosk,52.0,False,Room Upgrade,False,0.0
+BK-1973,2026-11-27,18,Front Desk,271.0,False,None,False,0.0
+BK-1928,2026-11-05,6,Front Desk,253.0,False,Breakfast,False,0.0
+BK-1807,2026-11-06,17,Mobile,50.0,False,Late Checkout,False,0.0
+BK-1249,2026-11-05,15,Kiosk,56.0,False,Breakfast,True,22.0
+BK-1213,2026-11-10,9,Front Desk,190.0,False,None,False,0.0
+BK-1312,2026-11-28,16,Kiosk,84.0,False,Breakfast,False,0.0
+BK-1481,2026-11-24,19,Front Desk,159.0,False,Late Checkout,False,0.0
+BK-1949,2026-11-05,14,Front Desk,225.0,True,None,False,0.0
+BK-1136,2026-11-12,15,Mobile,68.0,False,None,False,0.0
+BK-1059,2026-11-09,16,Front Desk,358.0,False,Room Upgrade,False,0.0
+BK-1359,2026-11-05,13,KIOSK,60.0,False,Late Checkout,False,0.0
+BK-1280,2026-11-28,14,Kiosk,91.0,False,Late Checkout,True,30.0
+BK-1599,2026-11-21,18,Front Desk,324.0,False,None,False,0.0
+BK-1961,2026-11-24,14,Mobile,62.0,False,Breakfast,False,0.0
+BK-1309,2026-11-16,8,Front Desk,255.0,False,Late Checkout,False,0.0
+BK-1174,2026-11-15,16,Front Desk,296.0,False,None,False,0.0
+BK-1432,2026-11-02,15,Front Desk,354.0,False,Late Checkout,False,0.0
+BK-1636,2026-11-30,12,Mobile,54.0,False,None,False,0.0
+BK-1891,2026-11-20,16,Front Desk,372.0,False,None,False,0.0
+BK-1428,2026-11-22,14,Kiosk,76.0,False,Room Upgrade,False,0.0
+BK-1593,2026-11-30,17,Front Desk,412.0,False,Room Upgrade,False,0.0
+BK-1290,2026-11-12,14,Mobile,46.0,False,Room Upgrade,False,0.0
+BK-1070,2026-11-21,14,MOBILE,64.0,False,Late Checkout,False,0.0
+BK-1994,2026-11-05,16,Mobile,60.0,False,Room Upgrade,False,0.0
+BK-1096,2026-11-18,15,Kiosk,53.0,False,Breakfast,False,0.0
+BK-1010,2026-11-19,16,Kiosk,50.0,False,Breakfast,False,0.0
+BK-1296,2026-11-11,11,Kiosk,71.0,False,Breakfast,False,0.0
+BK-1853,2026-11-30,12,Front Desk,200.0,False,Room Upgrade,False,0.0
+BK-1580,2026-11-26,19,Kiosk,80.0,False,Late Checkout,True,30.0
+BK-1286,2026-11-19,14,Kiosk,66.0,False,Room Upgrade,False,0.0
+BK-1101,2026-11-30,12,Mobile,51.0,False,Room Upgrade,False,0.0
+BK-1497,2026-11-16,8,Kiosk,59.0,False,None,False,0.0
+BK-1732,2026-11-24,13,Front Desk,256.0,False,None,False,0.0
+BK-1468,2026-11-29,16,Kiosk,77.0,False,Late Checkout,False,0.0
+BK-1705,2026-11-07,17,Kiosk,101.0,False,Late Checkout,False,0.0
+BK-1030,2026-11-01,14,Front Desk,234.0,False,Breakfast,False,0.0
+BK-1365,2026-11-03,11,Kiosk,104.0,False,Breakfast,False,0.0
+BK-1884,2026-11-21,15,Front Desk,467.0,False,Room Upgrade,False,0.0
+BK-1076,2026-11-07,8,Front Desk,231.0,False,None,False,0.0
+BK-1394,2026-11-18,18,Kiosk,55.0,False,Breakfast,False,0.0
+BK-1054,2026-11-03,16,Mobile,41.0,False,Late Checkout,False,0.0
+BK-1023,2026-11-24,16,Front Desk,365.0,False,None,False,0.0
+BK-1895,2026-11-09,15,Mobile,55.0,False,Late Checkout,True,30.0
+BK-1444,2026-11-04,17,Mobile,55.0,False,Room Upgrade,False,0.0
+BK-1254,2026-11-24,15,Kiosk,78.0,False,Late Checkout,False,0.0
+BK-1430,2026-11-27,13,Front Desk,227.0,False,Breakfast,False,0.0
+BK-1626,2026-11-05,17,Mobile,57.0,False,Room Upgrade,False,0.0
+BK-1548,2026-11-08,15,Front Desk,245.0,False,Breakfast,False,0.0
+BK-1657,2026-11-24,6,Front Desk,10800.0,False,Late Checkout,False,0.0
+BK-1158,2026-11-01,16,Front Desk,322.0,False,Room Upgrade,False,0.0
+BK-1874,2026-11-06,9,Front Desk,273.0,False,None,False,0.0
+BK-1649,2026-11-19,16,Mobile,49.0,False,Room Upgrade,False,0.0
+BK-1810,2026-11-13,14,Front Desk,262.0,False,None,False,0.0
+BK-1535,2026-11-26,5,Front Desk,257.0,False,Late Checkout,True,30.0
+BK-1680,2026-11-08,16,Front Desk,397.0,False,None,False,0.0
+BK-1689,2026-11-29,14,Front Desk,253.0,False,Breakfast,False,0.0
+BK-1529,2026-11-19,12,Front Desk,261.0,False,None,False,0.0
+BK-1518,2026-11-16,14,Kiosk,54.0,False,Breakfast,False,0.0
+BK-1408,2026-11-20,1,Front Desk,0.0,False,None,False,0.0
+BK-1039,2026-11-27,10,Front Desk,288.0,False,None,False,0.0
+BK-1307,2026-11-11,10,Mobile,58.0,False,Breakfast,False,0.0
+BK-1670,2026-11-01,14,Mobile,44.0,False,Room Upgrade,True,55.0
+BK-1919,2026-11-28,16,Front Desk,368.0,False,None,False,0.0
+BK-1479,2026-11-08,11,Front Desk,199.0,False,None,False,0.0
+BK-1066,2026-11-18,8,Front Desk,206.0,False,None,False,0.0
+BK-1530,2026-11-25,9,Front Desk,199.0,False,None,False,0.0
+BK-1067,2026-11-26,10,Front Desk,285.0,False,None,False,0.0
+BK-1715,2026-11-25,9,Kiosk,77.0,False,Late Checkout,False,0.0
+BK-1235,2026-11-25,10,Mobile,59.0,False,Room Upgrade,False,0.0
+BK-1536,2026-11-26,1,Mobile,46.0,False,Late Checkout,False,0.0
+BK-1107,2026-11-14,9,Front Desk,255.0,False,None,False,0.0
+BK-1926,2026-11-28,16,Kiosk,57.0,False,Breakfast,True,22.0
+BK-1531,2026-11-26,14,Front Desk,270.0,False,None,False,0.0
+BK-1633,2026-11-07,16,Kiosk,80.0,False,Breakfast,True,22.0
+BK-1542,2026-11-15,20,Kiosk,73.0,False,Breakfast,True,22.0
+BK-1554,2026-11-07,16,Mobile,55.0,False,Breakfast,False,0.0
+BK-1798,2026-11-18,16,Front Desk,373.0,False,None,False,0.0
+BK-1244,2026-11-06,15,Mobile,69.0,False,Room Upgrade,False,0.0
+BK-1660,2026-11-02,21,Mobile,45.0,False,None,False,0.0
+BK-1883,2026-11-22,13,Front Desk,191.0,False,Breakfast,False,0.0
+BK-1589,2026-11-26,8,Kiosk,90.0,False,Late Checkout,False,0.0
+BK-1088,2026-11-02,14,Kiosk,78.0,False,Late Checkout,False,0.0
+BK-1063,2026-11-25,11,Front Desk,241.0,False,None,False,0.0
+BK-1886,2026-11-28,10,Front Desk,287.0,False,Late Checkout,False,0.0
+BK-1342,2026-11-30,12,Kiosk,64.0,False,Room Upgrade,True,55.0
+BK-1275,2026-11-17,10,Front Desk,268.0,False,None,False,0.0
+BK-1706,2026-11-04,18,Mobile,76.0,False,Room Upgrade,True,55.0
+BK-1857,2026-11-08,13,Mobile,45.0,False,None,False,0.0
+BK-1617,2026-11-14,16,Front Desk,383.0,False,Room Upgrade,True,55.0
+BK-1209,2026-11-19,14,Front Desk,217.0,False,None,False,0.0
+BK-1109,2026-11-28,16,Front Desk,448.0,False,Breakfast,False,0.0
+BK-1277,2026-11-17,18,Front Desk,340.0,False,None,False,0.0
+BK-1184,2026-11-09,11,Front Desk,242.0,False,Room Upgrade,False,0.0
+BK-1905,2026-11-23,16,Kiosk,67.0,False,Breakfast,False,0.0
+BK-1482,2026-11-18,4,Kiosk,83.0,False,Late Checkout,False,0.0
+BK-1306,2026-11-22,21,Kiosk,66.0,False,Late Checkout,False,0.0
+BK-1688,2026-11-02,16,Front Desk,380.0,False,Room Upgrade,False,0.0
+BK-1974,2026-11-27,17,Mobile,40.0,False,Breakfast,True,22.0
+BK-1825,2026-11-13,16,Front Desk,417.0,False,None,False,0.0
+BK-1879,2026-11-29,5,Front Desk,276.0,False,None,False,0.0
+BK-1785,2026-11-13,19,Kiosk,64.0,False,Room Upgrade,True,55.0
+BK-1859,2026-11-09,14,Front Desk,259.0,False,None,False,0.0
+BK-1521,2026-11-19,15,Kiosk,88.0,False,Breakfast,False,0.0
+BK-1836,2026-11-28,15,Front Desk,292.0,False,None,False,0.0
+BK-1086,2026-11-08,15,Mobile,42.0,False,Breakfast,True,22.0
+BK-1673,2026-11-19,14,Kiosk,74.0,False,Breakfast,False,0.0
+BK-1321,2026-11-04,15,Mobile,10800.0,False,Room Upgrade,True,55.0
+BK-1281,2026-11-22,6,Kiosk,86.0,False,Breakfast,False,0.0
+BK-1557,2026-11-13,12,Front Desk,230.0,False,Room Upgrade,True,55.0
+BK-1350,2026-11-25,12,Front Desk,313.0,False,None,False,0.0
+BK-1756,2026-11-04,16,Front Desk,411.0,False,None,False,0.0
+BK-1398,2026-11-16,13,Mobile,47.0,False,Late Checkout,True,30.0
+BK-1305,2026-11-06,11,Front Desk,171.0,False,None,False,0.0
+BK-1631,2026-11-16,0,Kiosk,97.0,False,Late Checkout,False,0.0
+BK-1462,2026-11-14,14,Front Desk,297.0,False,None,False,0.0
+BK-1764,2026-11-28,20,Kiosk,62.0,False,Late Checkout,False,0.0
+BK-1490,2026-11-26,18,mobile,58.0,False,None,False,0.0
+BK-1817,2026-11-02,15,Kiosk,77.0,False,Room Upgrade,False,0.0
+BK-1861,2026-11-01,16,Kiosk,60.0,False,Room Upgrade,False,0.0
+BK-1533,2026-11-29,13,Kiosk,101.0,False,Late Checkout,False,0.0
+BK-1811,2026-11-08,22,Kiosk,100.0,False,Breakfast,False,0.0
+BK-1596,2026-11-25,12,Front Desk,248.0,False,None,False,0.0
+BK-1055,2026-11-05,11,Front Desk,243.0,False,Breakfast,False,0.0
+BK-1120,2026-11-26,14,Front Desk,205.0,False,Room Upgrade,False,0.0
+BK-1900,2026-11-21,16,Front Desk,275.0,False,None,False,0.0
+BK-1025,2026-11-30,10,Kiosk,64.0,False,Late Checkout,False,0.0
+BK-1072,2026-11-20,16,Front Desk,417.0,False,None,False,0.0
+BK-1044,2026-11-15,22,Front Desk,327.0,False,None,False,0.0
+BK-1259,2026-11-09,20,Kiosk,115.0,False,Breakfast,False,0.0
+BK-1208,2026-11-27,19,Front Desk,0.0,False,Room Upgrade,False,0.0
+BK-1294,2026-11-04,15,Kiosk,93.0,False,Breakfast,False,0.0
+BK-1993,2026-11-23,13,Kiosk,65.0,False,None,False,0.0
+BK-1713,2026-11-24,17,Front Desk,391.0,False,Late Checkout,True,30.0
+BK-1298,2026-11-27,14,Kiosk,59.0,False,Breakfast,False,0.0
+BK-1786,2026-11-21,12,Front Desk,225.0,False,None,False,0.0
+BK-1445,2026-11-03,9,Front Desk,237.0,False,None,False,0.0
+BK-1334,2026-11-08,13,Front Desk,282.0,False,None,False,0.0
+BK-1653,2026-11-05,7,Front Desk,264.0,False,None,False,0.0
+BK-1168,2026-11-22,22,Front Desk,256.0,False,None,False,0.0
+BK-1247,2026-11-09,11,Kiosk,51.0,False,Late Checkout,False,0.0
+BK-1844,2026-11-26,14,Mobile,44.0,False,Breakfast,False,0.0
+BK-1954,2026-11-24,14,Front Desk,263.0,False,None,False,0.0
+BK-1777,2026-11-27,15,Mobile,47.0,False,Late Checkout,True,30.0
+BK-1331,2026-11-08,18,Front Desk,390.0,False,Breakfast,False,0.0
+BK-1310,2026-11-01,23,Front Desk,259.0,False,Breakfast,False,0.0
+BK-1060,2026-11-07,11,Front Desk,253.0,False,None,False,0.0
+BK-1513,2026-11-13,19,Front Desk,185.0,False,None,False,0.0
+BK-1604,2026-11-05,14,Front Desk,190.0,True,None,False,0.0
+BK-1605,2026-11-22,16,Kiosk,53.0,False,Room Upgrade,False,
+BK-1849,2026-11-13,17,Front Desk,350.0,False,None,False,0.0
+BK-1485,2026-11-23,20,Mobile,34.0,False,Breakfast,False,0.0
+BK-1423,2026-11-30,8,Front Desk,251.0,False,None,False,0.0
+BK-1602,2026-11-29,16,Mobile,42.0,False,Room Upgrade,False,0.0
+BK-1198,2026-11-05,19,Mobile,60.0,False,Late Checkout,True,30.0
+BK-1344,2026-11-03,16,Mobile,54.0,True,None,False,0.0
+BK-1893,2026-11-18,15,Kiosk,88.0,False,Late Checkout,False,0.0
+BK-1832,2026-11-13,12,Kiosk,79.0,False,Late Checkout,False,0.0
+BK-1638,2026-11-05,15,Mobile,43.0,False,None,False,0.0
+BK-1333,2026-11-18,14,Mobile,40.0,False,Breakfast,True,22.0
+BK-1453,2026-11-21,17,Kiosk ,62.0,False,Room Upgrade,True,55.0
+BK-1327,2026-11-07,14,Mobile,66.0,False,Late Checkout,True,30.0
+BK-1110,2026-11-25,16,Mobile,46.0,False,Breakfast,False,0.0
+BK-1828,2026-11-20,10,Front Desk,219.0,False,None,False,0.0
+BK-1959,2026-11-05,16,Kiosk,52.0,False,Breakfast,False,0.0
+BK-1352,2026-11-28,12,Mobile,52.0,False,Breakfast,True,22.0
+BK-1265,2026-11-20,15,Front Desk,338.0,False,None,False,0.0
+BK-1911,2026-11-08,20,Front Desk,,False,Late Checkout,False,0.0
+BK-1746,2026-11-17,0,Front Desk,196.0,False,None,False,0.0
+BK-1420,2026-11-23,6,Front Desk,266.0,False,None,False,0.0
+BK-1811,2026-11-08,22,Kiosk,100.0,False,Breakfast,False,0.0
+BK-1634,2026-11-04,22,FRONT DESK,315.0,False,None,False,0.0
+BK-1587,2026-11-01,16,Mobile,51.0,False,Breakfast,False,0.0
+BK-1662,2026-11-28,10,Front Desk,199.0,False,None,False,0.0
+BK-1851,2026-11-18,21,Kiosk,82.0,False,Breakfast,False,0.0
+BK-1137,2026-11-08,14,Kiosk,64.0,False,Late Checkout,False,0.0
+BK-1370,2026-11-20,14,Front Desk,290.0,False,None,False,0.0
+BK-1381,2026-11-06,17,Front Desk,351.0,False,Room Upgrade,True,55.0
+BK-1780,2026-11-21,17,Front Desk,266.0,False,None,False,0.0
+BK-1760,2026-11-19,9,Front Desk,257.0,False,None,False,0.0
+BK-1682,2026-11-11,13,Front Desk,221.0,False,Room Upgrade,True,55.0
+BK-1847,2026-11-30,16,Front Desk,336.0,False,None,False,0.0
+BK-1332,2026-11-07,20,Kiosk,56.0,False,Late Checkout,False,0.0
+BK-1707,2026-11-26,17,Mobile,49.0,False,Room Upgrade,False,
+BK-1218,2026-11-06,17,Mobile,58.0,False,Room Upgrade,False,0.0
+BK-1425,2026-11-06,12,Mobile,64.0,False,Breakfast,True,22.0
+BK-1448,2026-11-12,15,Front Desk,404.0,False,Room Upgrade,False,0.0
+BK-1722,2026-11-09,15,Front Desk,425.0,False,Breakfast,False,0.0
+BK-1362,2026-11-23,8,Kiosk,65.0,False,Room Upgrade,False,0.0
+BK-1078,2026-11-29,20,Kiosk,74.0,False,Breakfast,True,22.0
+BK-1029,2026-11-21,14,Kiosk,66.0,False,Breakfast,False,0.0
+BK-1943,2026-11-14,18,Front Desk,376.0,False,Breakfast,False,0.0
+BK-1951,2026-11-25,14,Kiosk,87.0,False,Room Upgrade,False,0.0
+BK-1237,2026-11-30,17,Kiosk,52.0,False,Late Checkout,False,0.0
+BK-1652,2026-11-24,16,Kiosk,92.0,False,Late Checkout,True,30.0
+BK-1371,2026-11-24,12,Front Desk,179.0,False,Room Upgrade,False,0.0
+BK-1165,2026-11-03,13,Front Desk,216.0,False,None,False,0.0
+BK-1814,2026-11-18,15,Mobile,50.0,False,None,False,0.0
+BK-1178,2026-11-05,20,Mobile,52.0,False,Room Upgrade,False,0.0
+BK-1478,2026-11-03,20,Front Desk,273.0,False,None,False,0.0
+BK-1065,2026-11-14,11,Front Desk,199.0,False,None,False,0.0
+BK-1141,2026-11-17,21,Front Desk,248.0,False,None,False,0.0
+BK-1260,2026-11-20,15,Front Desk,316.0,False,None,False,0.0
+BK-1864,2026-11-28,11,Front Desk,226.0,False,None,False,0.0
+BK-1708,2026-11-21,16,Front Desk,286.0,False,None,False,0.0
+BK-1526,2026-11-02,14,Front Desk,196.0,False,Breakfast,False,0.0
+BK-1963,2026-11-22,15,Mobile,66.0,True,None,False,0.0
+BK-1261,2026-11-17,16,Front Desk,413.0,False,Late Checkout,False,0.0
+BK-1477,2026-11-26,16,Front Desk,319.0,False,Late Checkout,True,30.0
+BK-1323,2026-11-26,17,Kiosk,90.0,False,Late Checkout,False,0.0
+BK-1221,2026-11-12,19,Front Desk,302.0,False,None,False,0.0
+BK-1829,2026-11-17,17,Front Desk,252.0,False,None,False,0.0
+BK-1318,2026-11-20,11,Front Desk,241.0,False,None,False,0.0
+BK-1292,2026-11-06,15,Front Desk,303.0,False,None,False,0.0
+BK-1948,2026-11-19,14,Mobile,80.0,False,Late Checkout,False,0.0
+BK-1049,2026-11-19,8,Kiosk,87.0,False,Late Checkout,True,30.0
+BK-1737,2026-11-17,15,Mobile,77.0,False,Breakfast,True,22.0
+BK-1002,2026-11-29,10,Front Desk,268.0,False,None,False,0.0
+BK-1552,2026-11-12,12,Front Desk,283.0,False,None,False,0.0
+BK-1377,2026-11-11,15,Front Desk,411.0,False,None,False,0.0
+BK-1916,2026-11-21,15,Front Desk,325.0,False,None,False,0.0
+BK-1544,2026-11-11,8,Front Desk,211.0,False,None,False,0.0
+BK-1788,2026-11-26,13,Mobile,71.0,False,None,False,0.0
+BK-1136,2026-11-12,15,Mobile,68.0,False,None,False,0.0
+BK-1499,2026-11-29,13,Front Desk,247.0,False,Breakfast,False,0.0
+BK-1585,2026-11-12,18,Mobile,72.0,False,Room Upgrade,False,0.0
+BK-1033,2026-11-22,15,Kiosk,85.0,False,Room Upgrade,False,0.0
+BK-1031,2026-11-12,19,Kiosk,86.0,False,Late Checkout,False,0.0
+BK-1231,2026-11-07,14,Front Desk,205.0,False,None,False,0.0
+BK-1758,2026-11-29,11,Front Desk,253.0,False,None,False,0.0
+BK-1192,2026-11-07,11,Kiosk,108.0,False,None,False,0.0
+BK-1346,2026-11-28,9,Kiosk,87.0,False,Room Upgrade,False,0.0
+BK-1003,2026-11-15,21,Kiosk,93.0,False,Breakfast,False,0.0
+BK-1204,2026-11-29,13,Kiosk,64.0,False,Breakfast,False,0.0
+BK-1669,2026-11-28,16,Front Desk,402.0,False,None,False,0.0
+BK-1583,2026-11-23,19,Mobile,53.0,False,Late Checkout,False,0.0
+BK-1319,2026-11-28,5,Kiosk,61.0,False,Breakfast,False,0.0
+BK-1077,2026-11-12,19,Front Desk,270.0,False,None,False,0.0
+BK-1084,2026-11-04,11,Front Desk,248.0,False,None,False,0.0
+BK-1299,2026-11-17,19,Front Desk,192.0,False,None,False,0.0
+BK-1082,2026-11-14,17,Kiosk,83.0,False,Late Checkout,False,0.0
+BK-1361,2026-11-27,1,Front Desk,272.0,False,None,False,0.0
+BK-1380,2026-11-04,20,Kiosk,69.0,False,Breakfast,False,0.0
+BK-1833,2026-11-04,22,Kiosk,56.0,False,None,False,0.0
+BK-1527,2026-11-23,14,front desk,254.0,False,None,False,0.0
+BK-1783,2026-11-25,12,Mobile,68.0,False,Breakfast,False,0.0
+BK-1687,2026-11-14,14,Front Desk,208.0,False,None,False,0.0
+BK-1289,2026-11-21,14,Front Desk,138.0,True,None,False,0.0
+BK-1005,2026-11-08,12,Kiosk,82.0,False,None,False,0.0
+BK-1971,2026-11-25,16,Mobile,5400.0,False,Late Checkout,False,0.0
+BK-1483,2026-11-15,16,Mobile,57.0,False,Breakfast,False,0.0
+BK-1097,2026-11-26,9, Mobile,52.0,False,Room Upgrade,False,0.0
+BK-1451,2026-11-29,12,Front Desk,263.0,False,None,False,0.0
+BK-1678,2026-11-01,12,Front Desk,191.0,False,None,False,0.0
+BK-1880,2026-11-15,10,Front Desk,304.0,True,None,False,0.0
+BK-1266,2026-11-12,16,Front Desk,340.0,False,Room Upgrade,False,0.0
+BK-1436,2026-11-28,12,Front Desk,205.0,False,Late Checkout,True,30.0
+BK-1439,2026-11-05,16,Front Desk,370.0,False,Breakfast,False,0.0
+BK-1314,2026-11-06,17,Mobile,36.0,False,None,False,0.0
+BK-1827,2026-11-22,17,Kiosk,91.0,False,Room Upgrade,False,0.0
+BK-1936,2026-11-21,14,Kiosk,73.0,False,Breakfast,False,0.0
+BK-1118,2026-11-21,10,Mobile,0.0,True,None,False,0.0
+BK-1382,2026-11-08,10,Front Desk,262.0,False,None,False,0.0
+BK-1250,2026-11-01,14,Kiosk,64.0,False,Late Checkout,False,0.0
+BK-1449,2026-11-28,16,Kiosk,60.0,False,Breakfast,True,22.0
+BK-1447,2026-11-17,17,Front Desk,431.0,False,Room Upgrade,False,0.0
+BK-1009,2026-11-26,9,Mobile,55.0,False,Breakfast,False,0.0
+BK-1196,2026-11-04,15,Front Desk,349.0,False,None,False,0.0
+BK-1613,2026-11-05,16,Front Desk,476.0,False,None,False,0.0
+BK-1081,2026-11-03,18,Kiosk,55.0,False,Room Upgrade,False,0.0
+BK-1889,2026-11-03,0,Front Desk,196.0,False,Late Checkout,False,0.0
+BK-1494,2026-11-09,16,Kiosk,65.0,False,None,False,0.0
+BK-1629,2026-11-26,18,Kiosk,78.0,False,Late Checkout,False,0.0
+BK-1239,2026-11-20,12,Kiosk,51.0,False,Breakfast,False,0.0
+BK-1970,2026-11-26,15,Front Desk,357.0,False,None,False,0.0
+BK-1211,2026-11-28,19,Kiosk,84.0,False,Late Checkout,False,0.0
+BK-1728,2026-11-04,8,Kiosk,92.0,False,Breakfast,True,22.0
+BK-1824,2026-11-16,12,Front Desk,223.0,False,Breakfast,False,0.0
+BK-1411,2026-11-07,19,Front Desk,247.0,False,Room Upgrade,False,0.0
+BK-1227,2026-11-26,4,Front Desk,197.0,False,None,False,0.0
+BK-1868,2026-11-17,15,Kiosk,95.0,False,Room Upgrade,False,0.0
+BK-1584,2026-11-09,21,Front Desk,230.0,False,None,False,0.0
+BK-1808,2026-11-07,14,Kiosk,57.0,False,Breakfast,False,0.0
+BK-1177,2026-11-01,14,Front Desk,231.0,False,None,False,0.0
+BK-1467,2026-11-20,18,Front Desk,326.0,False,None,False,0.0
+BK-1507,2026-11-13,19,Mobile,61.0,False,Room Upgrade,False,0.0
+BK-1486,2026-11-02,22,Front Desk,212.0,False,Room Upgrade,False,0.0
+BK-1328,2026-11-20,15,Mobile,50.0,True,Breakfast,False,0.0
+BK-1751,2026-11-22,4,Front Desk,271.0,False,None,False,
+BK-1007,2026-11-21,16,Mobile,58.0,False,Room Upgrade,False,0.0
+BK-1155,2026-11-08,15,Front Desk,316.0,False,None,False,0.0
+BK-1549,2026-11-21,16,Front Desk,438.0,False,None,False,0.0
+BK-1551,2026-11-12,23, Mobile,27.0,False,Breakfast,False,0.0
+BK-1500,2026-11-10,17,Front Desk,322.0,False,Late Checkout,False,0.0
+BK-1989,2026-11-05,13,Front Desk,204.0,False,Late Checkout,False,0.0
+BK-1789,2026-11-07,11,Mobile,41.0,False,Late Checkout,False,0.0
+BK-1582,2026-11-30,10,Mobile,30.0,False,Room Upgrade,False,0.0
+BK-1920,2026-11-04,16,Kiosk,64.0,False,Breakfast,False,0.0
+BK-1813,2026-11-09,18,Kiosk,85.0,False,Breakfast,False,0.0
+BK-1947,2026-11-18,13,Front Desk,240.0,False,None,False,0.0
+BK-1575,2026-11-28,12,Front Desk,278.0,False,None,False,0.0
+BK-1433,2026-11-21,16,Front Desk,387.0,False,None,False,
+BK-1538,2026-11-17,14,Mobile,56.0,False,Late Checkout,False,0.0
+BK-1591,2026-11-15,14,Mobile,47.0,False,Breakfast,True,22.0
+BK-1718,2026-11-25,14,Kiosk,85.0,False,None,False,0.0
+BK-1465,2026-11-28,19,Mobile,76.0,False,Room Upgrade,True,55.0
+BK-1774,2026-11-12,19,Mobile,47.0,False,Late Checkout,False,0.0
+BK-1228,2026-11-23,15,Front Desk,386.0,False,None,False,0.0
+BK-1442,2026-11-16,16,Mobile,75.0,False,None,False,0.0
+BK-1739,2026-11-13,12,Kiosk,82.0,True,Breakfast,False,0.0
+BK-1212,2026-11-02,16,Front Desk,355.0,False,Late Checkout,False,0.0
+BK-1079,2026-11-08,7,Mobile,79.0,False,Breakfast,True,22.0
+BK-1148,2026-11-10,15,Mobile,63.0,False,Late Checkout,False,0.0
+BK-1302,2026-11-05,16,Front Desk,335.0,False,None,False,0.0
+BK-1567,2026-11-18,23,Kiosk,56.0,False,None,False,0.0
+BK-1988,2026-11-05,12,Front Desk,247.0,False,Breakfast,False,0.0
+BK-1885,2026-11-11,5,Kiosk,54.0,False,Breakfast,False,0.0
+BK-1655,2026-11-04,14,Kiosk,59.0,False,Room Upgrade,False,0.0
+BK-1778,2026-11-21,16,Front Desk,265.0,False,None,False,0.0
+BK-1351,2026-11-20,9,Kiosk,,False,Room Upgrade,False,0.0
+BK-1133,2026-11-09,11,Front Desk,238.0,False,None,False,0.0
+BK-1558,2026-11-20,11,Kiosk,83.0,False,None,False,0.0
+BK-1311,2026-11-09,15,Mobile,48.0,False,Breakfast,False,0.0
+BK-1616,2026-11-29,16,Mobile,72.0,False,Room Upgrade,False,0.0
+BK-1737,2026-11-17,15,Mobile,77.0,False,Breakfast,True,22.0
+BK-1800,2026-11-12,16,Front Desk,296.0,False,None,False,0.0
+BK-1000,2026-11-07,12,Kiosk,81.0,False,None,False,0.0
+BK-1316,2026-11-29,19,Mobile,67.0,False,Room Upgrade,True,55.0
+BK-1717,2026-11-29,16,Mobile,62.0,False,Breakfast,True,22.0
+BK-1806,2026-11-29,17,Front Desk,256.0,False,None,False,0.0
+BK-1357,2026-11-30,16,Kiosk,71.0,False,Room Upgrade,False,0.0
+BK-1822,2026-11-19,16,Front Desk,177.0,False,Late Checkout,False,0.0
+BK-1495,2026-11-11,12,Front Desk,220.0,False,None,False,0.0
+BK-1388,2026-11-25,2,Front Desk,301.0,False,None,False,0.0
+BK-1172,2026-11-03,16,Kiosk,56.0,False,Room Upgrade,False,0.0
+BK-1125,2026-11-13,16,Mobile,41.0,False,Late Checkout,False,0.0
+BK-1411,2026-11-07,19,Front Desk,247.0,False,Room Upgrade,False,0.0
+BK-1784,2026-11-07,10,Kiosk,60.0,False,Breakfast,False,0.0
+BK-1976,2026-11-13,1,Front Desk,245.0,False,Late Checkout,False,0.0
+BK-1915,2026-11-28,18,Kiosk,77.0,False,Late Checkout,True,30.0
+BK-1090,2026-11-06,17,Front Desk,336.0,False,Room Upgrade,False,0.0
+BK-1952,2026-11-02,14,Front Desk,275.0,False,None,False,0.0
+BK-1181,2026-11-14,10,Mobile,62.0,False,None,False,0.0
+BK-1363,2026-11-09,11,Kiosk,87.0,False,Breakfast,True,22.0
+BK-1274,2026-11-24,18,Kiosk,75.0,False,Late Checkout,True,30.0
+BK-1907,2026-11-11,18,Front Desk,333.0,False,Late Checkout,False,0.0
+BK-1069,2026-11-26,11,Front Desk,209.0,False,Room Upgrade,False,0.0
+BK-1291,2026-11-26,17,Kiosk,60.0,False,Late Checkout,False,0.0
+BK-1131,2026-11-25,11,Front Desk,241.0,False,None,False,0.0
+BK-1300,2026-11-06,14,Front Desk,275.0,False,Room Upgrade,False,0.0
+BK-1522,2026-11-23,16,Front Desk,370.0,False,Late Checkout,False,0.0
+BK-1326,2026-11-20,14,Front Desk,283.0,False,None,False,0.0
+BK-1144,2026-11-03,12,Mobile,29.0,False,Breakfast,False,0.0
+BK-1440,2026-11-28,6,Front Desk,176.0,False,Late Checkout,False,0.0
+BK-1590,2026-11-01,14,Front Desk,233.0,False,None,False,0.0
+BK-1650,2026-11-26,7,Kiosk,92.0,False,Late Checkout,True,30.0
+BK-1135,2026-11-01,8,Mobile,58.0,False,Room Upgrade,True,55.0
+BK-1424,2026-11-06,16,Front Desk,452.0,False,None,False,0.0
+BK-1164,2026-11-05,6,Front Desk,214.0,False,Room Upgrade,False,0.0
+BK-1028,2026-11-28,15,Front Desk,408.0,False,Late Checkout,False,0.0
+BK-1570,2026-11-30,17,Mobile,25.0,False,Late Checkout,True,30.0
+BK-1193,2026-11-17,11,Front Desk,164.0,False,None,False,0.0
+BK-1404,2026-11-01,15,Front Desk,264.0,False,None,False,0.0
+BK-1882,2026-11-16,20,Front Desk,238.0,False,Late Checkout,False,0.0
+BK-1169,2026-11-27,13,Kiosk,96.0,False,Breakfast,True,22.0
+BK-1506,2026-11-24,16,Front Desk,242.0,False,Late Checkout,False,0.0
+BK-1140,2026-11-19,14,Front Desk,230.0,False,None,False,0.0
+BK-1173,2026-11-05,17,Front Desk,447.0,False,None,False,0.0
+BK-1006,2026-11-29,16,Front Desk,318.0,False,None,False,0.0
+BK-1697,2026-11-29,16,Kiosk,85.0,False,Breakfast,True,22.0
+BK-1516,2026-11-08,17,Mobile,68.0,False,Room Upgrade,False,0.0
+BK-1073,2026-11-28,5,Mobile,47.0,False,Breakfast,False,0.0
+BK-1693,2026-11-23,19,Kiosk,66.0,False,Breakfast,True,22.0
+BK-1532,2026-11-30,13,Front Desk,244.0,False,Room Upgrade,False,0.0
+BK-1238,2026-11-25,10,Front Desk,186.0,False,None,False,0.0
+BK-1145,2026-11-01,11,Kiosk,79.0,False,Breakfast,False,0.0
+BK-1803,2026-11-26,12,Kiosk,87.0,False,Breakfast,False,0.0
+BK-1234,2026-11-01,18,Kiosk,63.0,False,Late Checkout,False,0.0
+BK-1220,2026-11-28,15,Front Desk,360.0,False,Late Checkout,False,0.0
+BK-1493,2026-11-01,5,Front Desk,199.0,False,None,False,0.0
+BK-1668,2026-11-03,17,Mobile,64.0,False,Room Upgrade,False,0.0
+BK-1132,2026-11-07,13,Mobile,61.0,False,Breakfast,False,0.0
+BK-1678,2026-11-01,12,Front Desk,191.0,False,None,False,0.0
+BK-1937,2026-11-20,13,Front Desk,208.0,False,None,False,0.0
+BK-1665,2026-11-24,2,Front Desk,265.0,False,None,False,0.0
+BK-1185,2026-11-15,7,Front Desk,263.0,False,Room Upgrade,False,0.0
+BK-1041,2026-11-28,15,Kiosk,80.0,False,Room Upgrade,False,0.0
+BK-1620,2026-11-15,19,Front Desk,194.0,False,None,False,0.0
+BK-1108,2026-11-23,19,Kiosk,90.0,False,Room Upgrade,False,0.0
+BK-1598,2026-11-13,8,Mobile,53.0,False,Late Checkout,True,30.0
+BK-1056,2026-11-19,14,Front Desk,210.0,False,Breakfast,False,0.0
+BK-1422,2026-11-14,17,Kiosk,72.0,False,Room Upgrade,False,0.0
+BK-1656,2026-11-16,16,Kiosk,76.0,False,Room Upgrade,False,0.0
+BK-1906,2026-11-25,14,Mobile,70.0,False,None,False,0.0
+BK-1872,2026-11-06,18,Front Desk,321.0,False,Late Checkout,False,0.0
+BK-1024,2026-11-12,12,Front Desk,234.0,False,None,False,0.0
+BK-1543,2026-11-22,17,Front Desk,327.0,False,None,False,0.0
+BK-1904,2026-11-16,9,Front Desk,207.0,False,Room Upgrade,False,0.0
+BK-1539,2026-11-20,14,Front Desk,179.0,False,None,False,0.0
+BK-1628,2026-11-16,18,Mobile,59.0,False,None,False,0.0
+BK-1704,2026-11-09,17,Front Desk,450.0,False,None,False,0.0
+BK-1939,2026-11-28,18,Front Desk,291.0,False,None,False,0.0
+BK-1338,2026-11-25,10,Front Desk,144.0,False,None,False,0.0
+BK-1051,2026-11-23,10,Front Desk,262.0,False,None,False,0.0
+BK-1383,2026-11-20,18,Kiosk,73.0,False,Late Checkout,False,0.0
+BK-1523,2026-11-15,19,Front Desk,247.0,False,None,False,0.0
+BK-1933,2026-11-17,15,Front Desk,417.0,False,None,False,0.0
+BK-1848,2026-11-03,13,Kiosk,81.0,False,Room Upgrade,False,0.0
+BK-1264,2026-11-26,10,Kiosk,96.0,False,Late Checkout,True,30.0
+BK-1545,2026-11-28,14,Front Desk,212.0,False,None,False,0.0
+BK-1721,2026-11-05,7,Front Desk,214.0,False,None,False,0.0
+BK-1692,2026-11-03,14,Front Desk,289.0,False,Late Checkout,False,0.0
+BK-1395,2026-11-02,22,Kiosk,,True,Late Checkout,False,0.0
+BK-1525,2026-11-02,17,Mobile,74.0,False,Room Upgrade,True,55.0
+BK-1464,2026-11-03,15,Front Desk,368.0,False,Breakfast,False,0.0
+BK-1018,2026-11-24,14,Front Desk,221.0,False,None,False,0.0
+BK-1908,2026-11-12,11,Front Desk,297.0,False,None,False,0.0
+BK-1501,2026-11-23,7,Front Desk,253.0,False,None,False,0.0
+BK-1576,2026-11-26,15,mobile,42.0,False,Late Checkout,True,30.0
+BK-1450,2026-11-30,14,Front Desk,254.0,False,None,False,0.0
+BK-1367,2026-11-16,14,Kiosk,65.0,False,None,False,0.0
+BK-1083,2026-11-17,11,Front Desk,207.0,False,None,False,0.0
+BK-1061,2026-11-18,11,Front Desk,202.0,False,None,False,0.0
+BK-1938,2026-11-13,16,Mobile,45.0,False,Breakfast,True,22.0
+BK-1272,2026-11-05,9,Front Desk,225.0,False,None,False,0.0
+BK-1285,2026-11-01,13,Kiosk,91.0,False,Late Checkout,False,0.0
+BK-1360,2026-11-05,19,Front Desk,255.0,False,None,False,0.0
+BK-1354,2026-11-02,18,Front Desk,373.0,False,Breakfast,False,0.0
+BK-1514,2026-11-20,15,Front Desk,399.0,False,None,False,0.0
+BK-1278,2026-11-02,15,Mobile,49.0,False,Breakfast,False,0.0
+BK-1012,2026-11-11,17,Kiosk,72.0,False,Breakfast,False,0.0
+BK-1182,2026-11-07,17,Front Desk,300.0,False,None,False,0.0
+BK-1368,2026-11-16,19,Front Desk,200.0,False,Breakfast,False,0.0
+BK-1903,2026-11-03,21,Kiosk,62.0,False,Room Upgrade,False,0.0
+BK-1625,2026-11-20,13,Front Desk,261.0,False,Breakfast,False,0.0
+BK-1223,2026-11-20,10,Front Desk,232.0,False,Room Upgrade,False,0.0
+BK-1581,2026-11-21,12,Front Desk,254.0,False,None,False,0.0
+BK-1743,2026-11-09,16,Front Desk,387.0,False,Late Checkout,False,0.0
+BK-1966,2026-11-15,14,Mobile,45.0,False,Room Upgrade,False,0.0
+BK-1837,2026-11-19,12,Kiosk,85.0,False,Breakfast,False,0.0
+BK-1877,2026-11-13,15,Front Desk,,False,None,False,0.0
+BK-1618,2026-11-28,17,Front Desk,401.0,False,None,False,0.0
+BK-1176,2026-11-03,14,Front Desk,266.0,False,None,False,0.0
+BK-1675,2026-11-05,11,Front Desk ,260.0,False,None,False,0.0
+BK-1749,2026-11-16,8,Mobile,61.0,False,Late Checkout,True,30.0
+BK-1595,2026-11-16,8,Kiosk,76.0,False,Breakfast,False,0.0
+BK-1456,2026-11-28,16,Front Desk,449.0,False,Late Checkout,False,0.0
+BK-1528,2026-11-22,17,Kiosk,60.0,False,Late Checkout,False,0.0
+BK-1393,2026-11-14,10,Kiosk,50.0,False,Late Checkout,False,0.0
+BK-1163,2026-11-24,15,Mobile,47.0,False,Breakfast,True,22.0
+BK-1248,2026-11-30,19,Mobile,72.0,True,Late Checkout,True,30.0
+BK-1644,2026-11-04,14,Front Desk,274.0,False,Room Upgrade,False,0.0
+BK-1942,2026-11-13,14,Kiosk,59.0,False,Late Checkout,False,0.0
+BK-1679,2026-11-01,8,Mobile,69.0,True,Breakfast,True,22.0
+BK-1375,2026-11-24,16,Mobile,53.0,False,Room Upgrade,False,0.0
+BK-1412,2026-11-03,16,Front Desk,371.0,False,Breakfast,False,0.0
+BK-1074,2026-11-15,17,Kiosk,73.0,False,Late Checkout,False,0.0
+BK-1113,2026-11-21,8,Front Desk,272.0,False,Breakfast,False,0.0
+BK-1578,2026-11-26,15,Front Desk,428.0,False,Breakfast,False,0.0
+BK-1568,2026-11-28,11,Front Desk,235.0,False,None,False,0.0
+BK-1390,2026-11-25,15,Front Desk,344.0,False,None,False,0.0
+BK-1104,2026-11-16,13,Mobile,51.0,False,Late Checkout,False,0.0
+BK-1114,2026-11-16,15,Front Desk,419.0,False,None,False,0.0
+BK-1417,2026-11-27,14,Mobile,67.0,False,Room Upgrade,False,0.0
+BK-1990,2026-11-06,13,Mobile,43.0,False,Late Checkout,False,0.0
+BK-1457,2026-11-09,14,Kiosk,90.0,False,Breakfast,True,22.0
+BK-1409,2026-11-24,10,Front Desk,256.0,False,None,False,0.0
+BK-1092,2026-11-10,12,Front Desk,256.0,False,None,False,0.0
+BK-1572,2026-11-17,10,Mobile,54.0,False,None,False,0.0
+BK-1089,2026-11-30,15,Front Desk,344.0,False,None,False,0.0
+BK-1336,2026-11-11,14,Mobile,63.0,False,Late Checkout,False,0.0
+BK-1660,2026-11-02,21,Mobile,45.0,False,None,False,0.0
+BK-1934,2026-11-09,17,Mobile,42.0,False,Late Checkout,False,0.0
+BK-1946,2026-11-06,0,Front Desk,174.0,False,None,False,0.0
+BK-1615,2026-11-25,16,Kiosk,98.0,False,Breakfast,False,0.0
+BK-1603,2026-11-07,18,Mobile,47.0,False,Room Upgrade,False,0.0
+BK-1621,2026-11-17,19,Front Desk,242.0,False,Room Upgrade,False,0.0
+BK-1094,2026-11-22,19,Front Desk,127.0,False,Late Checkout,False,0.0
+BK-1011,2026-11-23,15,Front Desk,270.0,False,None,False,0.0
+BK-1396,2026-11-22,15,Kiosk,98.0,False,Breakfast,False,
+BK-1541,2026-11-06,12,Mobile,62.0,False,None,False,0.0
+BK-1043,2026-11-16,15,Front Desk,415.0,False,None,False,0.0
+BK-1042,2026-11-28,12,Front Desk,240.0,False,None,False,0.0
+BK-1329,2026-11-09,10,Front Desk,267.0,False,None,False,0.0
+BK-1167,2026-11-08,7,Front Desk,200.0,False,Room Upgrade,False,0.0
+BK-1416,2026-11-12,19,Kiosk,93.0,False,Late Checkout,True,30.0
+BK-1888,2026-11-04,21,Mobile,48.0,False,Room Upgrade,False,0.0
+BK-1935,2026-11-01,19,Mobile,40.0,True,Breakfast,False,0.0
+BK-1767,2026-11-19,16,Mobile,56.0,False,Late Checkout,True,30.0
+BK-1100,2026-11-10,12,Front Desk,289.0,False,None,False,0.0
+BK-1426,2026-11-13,14,Front Desk,205.0,False,None,False,0.0
+BK-1894,2026-11-15,15,Mobile,47.0,False,Room Upgrade,True,55.0
+BK-1975,2026-11-17,21,Front Desk,230.0,False,None,False,0.0
+BK-1694,2026-11-17,12,Front Desk,168.0,False,None,False,0.0
+BK-1622,2026-11-30,3,Kiosk,91.0,False,Breakfast,False,0.0
+BK-1257,2026-11-22,1,Front Desk,319.0,False,None,False,0.0
+BK-1335,2026-11-01,16,Front Desk,412.0,False,Late Checkout,True,30.0
+BK-1015,2026-11-21,15,Mobile,53.0,False,Breakfast,False,0.0
+BK-1835,2026-11-06,18,Kiosk,115.0,False,Breakfast,False,0.0
+BK-1324,2026-11-03,15,Kiosk,87.0,False,Breakfast,True,22.0
+BK-1992,2026-11-21,15,Mobile,57.0,False,None,False,0.0
+BK-1222,2026-11-12,17,Front Desk,394.0,False,Room Upgrade,False,
+BK-1179,2026-11-26,18,Front Desk,259.0,False,Late Checkout,False,0.0
+BK-1998,2026-11-10,10,Mobile,54.0,False,Late Checkout,False,0.0
+BK-1521,2026-11-19,15,Kiosk,88.0,False,Breakfast,False,0.0
+BK-1022,2026-11-02,16,Mobile,53.0,False,Breakfast,False,0.0
+BK-1356,2026-11-16,14,Front Desk,200.0,False,None,False,0.0
+BK-1969,2026-11-21,15,Mobile,76.0,True,Room Upgrade,True,55.0
+BK-1873,2026-11-21,11,Kiosk,71.0,False,Room Upgrade,False,0.0
+BK-1340,2026-11-18,16,Front Desk,385.0,False,None,False,0.0
+BK-1431,2026-11-27,15,Front Desk,271.0,False,None,False,0.0
+BK-1559,2026-11-30,12,Kiosk,108.0,False,Late Checkout,False,0.0
+BK-1845,2026-11-19,21,Mobile,46.0,False,Breakfast,False,0.0
+BK-1203,2026-11-11,15,Mobile,36.0,True,Room Upgrade,False,0.0
+BK-1711,2026-11-11,20,Kiosk,77.0,False,Breakfast,False,0.0
+BK-1093,2026-11-04,17,Kiosk,73.0,False,Breakfast,False,0.0
+BK-1962,2026-11-01,18,Front Desk ,299.0,False,None,False,0.0
+BK-1068,2026-11-09,15,Front Desk,345.0,False,None,False,0.0
+BK-1792,2026-11-05,15,Front Desk,408.0,False,None,False,0.0
+BK-1284,2026-11-01,0,Front Desk,244.0,False,Breakfast,False,0.0
+BK-1816,2026-11-26,17,Mobile,70.0,False,Breakfast,False,0.0
+BK-1434,2026-11-30,20,Mobile,50.0,False,Breakfast,False,0.0
+BK-1153,2026-11-07,13,Front Desk,233.0,False,None,False,0.0
+BK-1075,2026-11-28,16,Front Desk,412.0,False,None,False,0.0
+BK-1741,2026-11-25,10,Kiosk,95.0,False,Breakfast,False,0.0
+BK-1446,2026-11-17,8,Front Desk,303.0,False,None,False,0.0
+BK-1188,2026-11-10,18,Front Desk,331.0,False,None,False,0.0
+BK-1271,2026-11-17,15,Front Desk,304.0,False,Breakfast,False,0.0
+BK-1236,2026-11-27,14,Mobile,46.0,False,Room Upgrade,False,0.0
+BK-1487,2026-11-27,20,Front Desk,240.0,False,None,False,0.0
+BK-1117,2026-11-15,14,Front Desk,210.0,False,None,False,
+BK-1830,2026-11-07,19,Kiosk,68.0,False,Breakfast,False,0.0
+BK-1512,2026-11-04,2,Front Desk,194.0,False,Breakfast,False,0.0
+BK-1930,2026-11-04,14,Front Desk,201.0,False,None,False,0.0
+BK-1601,2026-11-16,15,Front Desk,434.0,False,Late Checkout,False,0.0
+BK-1126,2026-11-09,12,Front Desk,231.0,False,None,False,0.0
+BK-1116,2026-11-18,17,Front Desk,445.0,False,None,False,0.0
+BK-1473,2026-11-18,12,front desk,229.0,False,Room Upgrade,False,0.0
+BK-1703,2026-11-19,18,Kiosk,80.0,False,None,False,0.0
+BK-1057,2026-11-07,19,Kiosk,88.0,False,Room Upgrade,False,0.0
+BK-1684,2026-11-29,10,Front Desk,212.0,False,None,False,0.0
+BK-1924,2026-11-28,16,Mobile,63.0,False,Breakfast,False,0.0
+BK-1369,2026-11-03,18,Mobile,42.0,False,Breakfast,False,0.0
+BK-1268,2026-11-07,17,Kiosk,81.0,False,Late Checkout,False,0.0
+BK-1046,2026-11-30,13,Front Desk,214.0,False,Late Checkout,True,30.0
+BK-1349,2026-11-16,16,Front Desk,433.0,False,Breakfast,False,0.0
+BK-1195,2026-11-29,16,Front Desk,355.0,False,None,False,0.0
+BK-1938,2026-11-13,16,Mobile,45.0,False,Breakfast,True,22.0
+BK-1846,2026-11-07,12,Front Desk,258.0,False,None,False,0.0
+BK-1978,2026-11-02,0,Mobile,52.0,False,Room Upgrade,False,0.0
+BK-1263,2026-11-17,16,Mobile,52.0,False,Late Checkout,False,0.0
+BK-1443,2026-11-19,13,Front Desk,220.0,False,Room Upgrade,False,
+BK-1685,2026-11-13,14,Front Desk,245.0,False,None,False,0.0
+BK-1304,2026-11-02,16,Front Desk,440.0,False,None,False,0.0
+BK-1341,2026-11-23,3,Front Desk,219.0,False,None,False,0.0
+BK-1643,2026-11-05,21,Front Desk,213.0,False,None,False,0.0
+BK-1981,2026-11-01,12,Kiosk,94.0,False,Late Checkout,False,0.0
+BK-1149,2026-11-07,15,Mobile,63.0,False,Room Upgrade,False,0.0
+BK-1124,2026-11-28,22,Front Desk,179.0,False,None,False,0.0
+BK-1887,2026-11-05,22,Front Desk,225.0,False,Room Upgrade,False,0.0
+BK-1834,2026-11-04,11,Mobile,51.0,False,Room Upgrade,False,0.0
+BK-1050,2026-11-12,10,Front Desk,274.0,False,None,False,0.0
+BK-1353,2026-11-17,17,Front Desk,375.0,False,None,False,0.0
+BK-1940,2026-11-16,17,Kiosk,68.0,True,Late Checkout,False,0.0
+BK-1142,2026-11-08,18,Kiosk,90.0,False,Breakfast,True,22.0
+BK-1470,2026-11-23,18,Kiosk,49.0,False,Room Upgrade,False,0.0
+BK-1399,2026-11-29,1,Front Desk,308.0,False,None,False,0.0
+BK-1635,2026-11-01,16,Front Desk,421.0,False,None,False,0.0
+BK-1320,2026-11-27,15,Front Desk,233.0,False,Breakfast,False,0.0
+BK-1019,2026-11-03,10,Kiosk,72.0,False,Late Checkout,False,0.0
+BK-1922,2026-11-08,16,Front Desk,388.0,False,None,False,0.0
+BK-1801,2026-11-09,8,Front Desk,241.0,False,Room Upgrade,False,0.0
+BK-1820,2026-11-05,14,Front Desk,308.0,False,None,False,0.0
+BK-1407,2026-11-16,11,Kiosk,56.0,False,None,False,0.0
+BK-1537,2026-11-22,22,Mobile,-42.0,False,Breakfast,False,0.0
+BK-1630,2026-11-26,15,Front Desk,390.0,False,None,False,0.0
+BK-1038,2026-11-27,20,Front Desk,174.0,False,None,False,0.0
+BK-1175,2026-11-14,15,Kiosk,88.0,False,Late Checkout,False,0.0
+BK-1245,2026-11-08,12,Front Desk,216.0,False,None,False,0.0
+BK-1953,2026-11-10,12,Front Desk,247.0,False,Room Upgrade,False,0.0
+BK-1677,2026-11-03,16,Kiosk,76.0,False,None,False,0.0
+BK-1765,2026-11-14,6,Front Desk,280.0,False,None,False,0.0
+BK-1870,2026-11-24,18,Front Desk,352.0,False,None,False,0.0
+BK-1154,2026-11-09,14,Front Desk,210.0,False,None,False,0.0
+BK-1287,2026-11-30,15,Kiosk,50.0,False,Late Checkout,False,0.0
+BK-1762,2026-11-09,16,Front Desk,351.0,False,None,False,0.0
+BK-1569,2026-11-10,14,Mobile,57.0,False,Breakfast,True,22.0
+BK-1754,2026-11-19,10,Front Desk,208.0,False,None,False,0.0
+BK-1017,2026-11-08,19,Front Desk,264.0,False,Room Upgrade,False,0.0
+BK-1127,2026-11-29,9,Mobile,25.0,False,Breakfast,False,0.0
+BK-1322,2026-11-19,7,Kiosk,91.0,True,None,False,0.0
+BK-1255,2026-11-15,15,Front Desk ,350.0,False,None,False,0.0
+BK-1667,2026-11-18,15,Kiosk,83.0,False,Late Checkout,True,30.0
+BK-1979,2026-11-09,16,Front Desk,399.0,False,Breakfast,True,22.0
+BK-1190,2026-11-13,17,Mobile,65.0,False,Breakfast,False,0.0
+BK-1115,2026-11-13,15,front desk,285.0,False,None,False,0.0
+BK-1626,2026-11-05,17,Mobile,57.0,False,Room Upgrade,False,0.0
+BK-1606,2026-11-29,15,Front Desk,350.0,False,None,False,0.0
+BK-1180,2026-11-23,21,Kiosk,80.0,False,Breakfast,False,0.0
+BK-1301,2026-11-24,15,Mobile,62.0,False,Breakfast,True,22.0
+BK-1770,2026-11-16,18,Kiosk,72.0,False,Late Checkout,False,0.0
+BK-1723,2026-11-24,12,Kiosk,93.0,False,Room Upgrade,False,0.0
+BK-1734,2026-11-30,18,Front Desk,294.0,False,None,False,0.0
+BK-1695,2026-11-26,12,Mobile,63.0,False,Breakfast,False,0.0
+BK-1790,2026-11-14,17,Front Desk,339.0,False,Room Upgrade,True,55.0
+BK-1517,2026-11-14,23,Mobile,29.0,False,Late Checkout,False,0.0
+BK-1999,2026-11-19,11,Kiosk,82.0,False,Room Upgrade,False,0.0
+BK-1045,2026-11-30,15,Kiosk,56.0,False,Late Checkout,True,30.0
+BK-1921,2026-11-26,12,Front Desk,192.0,False,None,False,0.0
+BK-1157,2026-11-02,9,Front Desk,236.0,True,None,False,0.0
+BK-1755,2026-11-17,15,Front Desk,352.0,False,Room Upgrade,False,0.0
+BK-1171,2026-11-01,12,Kiosk,69.0,False,Room Upgrade,False,0.0
+BK-1016,2026-11-04,15,Mobile,55.0,False,Late Checkout,True,30.0
+BK-1511,2026-11-25,19,Front Desk,280.0,False,None,False,0.0
+BK-1048,2026-11-30,12,Front Desk,196.0,False,Late Checkout,False,0.0
+BK-1986,2026-11-28,9,Front Desk,259.0,False,None,False,0.0
+BK-1852,2026-11-28,15,Kiosk,70.0,False,Late Checkout,False,0.0
+BK-1515,2026-11-01,20,Front Desk,240.0,False,None,False,0.0
+BK-1696,2026-11-08,4,Mobile,41.0,True,Late Checkout,False,0.0
+BK-1480,2026-11-14,15,Mobile,36.0,False,None,False,0.0
+BK-1283,2026-11-05,18,Front Desk,383.0,False,Room Upgrade,True,55.0
+BK-1745,2026-11-17,15,FRONT DESK,528.0,False,None,False,0.0
+BK-1664,2026-11-20,2,Front Desk,179.0,False,None,False,0.0
+BK-1225,2026-11-30,12,Front Desk,189.0,False,None,False,0.0
+BK-1026,2026-11-06,1,Front Desk,200.0,False,None,False,0.0
+BK-1793,2026-11-03,15,Front Desk,339.0,False,Room Upgrade,False,0.0
+BK-1437,2026-11-15,4,Front Desk,234.0,False,None,False,0.0
+BK-1964,2026-11-01,15,Kiosk,67.0,False,Late Checkout,True,30.0
+BK-1364,2026-11-09,3,Front Desk,284.0,False,None,False,0.0
+BK-1229,2026-11-28,17,Kiosk,86.0,False,Breakfast,False,0.0
+BK-1037,2026-11-17,18,Front Desk,361.0,False,None,False,0.0
+BK-1980,2026-11-03,19,Front Desk,274.0,False,None,False,0.0
+BK-1374,2026-11-01,12,Mobile,47.0,False,Room Upgrade,False,0.0
+BK-1469,2026-11-21,16,Front Desk,402.0,False,Breakfast,False,0.0
+BK-1982,2026-11-21,20,Kiosk,104.0,False,Late Checkout,True,30.0
+BK-1913,2026-11-12,15,Front Desk,298.0,False,None,False,0.0
+BK-1714,2026-11-04,15,Mobile,37.0,False,Room Upgrade,False,0.0
+BK-1736,2026-11-12,5,Kiosk,69.0,False,Late Checkout,False,0.0
+BK-1194,2026-11-20,18,Kiosk,67.0,False,None,False,0.0
+BK-1866,2026-11-25,17,Front Desk,376.0,False,None,False,0.0
+BK-1876,2026-11-12,7,Front Desk,214.0,False,None,False,0.0
+BK-1503,2026-11-03,15,Mobile,42.0,False,Late Checkout,False,0.0
+BK-1984,2026-11-23,20,Front Desk,231.0,False,None,False,0.0
+BK-1842,2026-11-27,16,Kiosk,56.0,False,Breakfast,False,0.0
+BK-1579,2026-11-05,9,front desk,245.0,False,None,False,0.0
+BK-1983,2026-11-16,7,Kiosk,87.0,False,None,False,0.0
+BK-1162,2026-11-30,15,Front Desk,349.0,False,None,False,0.0
+BK-1712,2026-11-29,16,Front Desk,349.0,False,None,False,0.0
+BK-1152,2026-11-28,11,Kiosk,69.0,True,Room Upgrade,False,0.0
+BK-1929,2026-11-09,22,Front Desk,261.0,False,None,False,0.0
+BK-1716,2026-11-21,10,Mobile,68.0,False,Room Upgrade,False,0.0
+BK-1843,2026-11-10,11,Mobile,58.0,False,Room Upgrade,True,55.0
+BK-1111,2026-11-30,17,Kiosk,69.0,False,Late Checkout,True,30.0
+BK-1226,2026-11-11,17,Front Desk,322.0,False,None,False,0.0
+BK-1759,2026-11-09,11,Front Desk,272.0,False,None,False,0.0
+BK-1103,2026-11-14,2,Front Desk,259.0,True,None,False,0.0
+BK-1421,2026-11-22,11,Kiosk,52.0,False,Room Upgrade,False,0.0
+BK-1419,2026-11-22,15,Kiosk,89.0,False,Breakfast,False,0.0
+BK-1761,2026-11-12,16,Front Desk,341.0,False,None,False,0.0
+BK-1586,2026-11-21,18,Front Desk,378.0,False,None,False,0.0
+BK-1898,2026-11-15,3,Front Desk,288.0,False,Room Upgrade,False,0.0
+BK-1672,2026-11-29,23,Mobile,49.0,False,Late Checkout,False,0.0
+BK-1119,2026-11-24,13,Kiosk,73.0,False,Breakfast,True,22.0
+BK-1053,2026-11-25,10,Kiosk,96.0,False,Breakfast,False,0.0
+BK-1151,2026-11-09,17,Kiosk,61.0,False,Late Checkout,False,0.0
+BK-1403,2026-11-04,13,Front Desk,213.0,False,None,False,0.0
+BK-1958,2026-11-13,16,Front Desk,266.0,False,None,False,0.0
+BK-1207,2026-11-07,12,Front Desk,242.0,False,None,False,0.0
+BK-1658,2026-11-16,19,Front Desk,183.0,False,Breakfast,False,0.0
+BK-1855,2026-11-20,11,Front Desk,288.0,False,None,False,0.0
+BK-1773,2026-11-03,8,Front Desk,252.0,False,Room Upgrade,False,0.0
+BK-1008,2026-11-07,14,Front Desk,207.0,False,None,False,0.0
+BK-1819,2026-11-29,19,Mobile,49.0,False,None,False,0.0
+BK-1036,2026-11-25,16,Mobile,56.0,False,Breakfast,False,0.0
+BK-1452,2026-11-14,18,Kiosk,65.0,False,Late Checkout,False,0.0
+BK-1651,2026-11-01,13,Kiosk,69.0,False,Breakfast,False,0.0
+BK-1253,2026-11-12,10,Front Desk,241.0,False,None,False,0.0
+BK-1303,2026-11-20,1,Front Desk,195.0,False,None,False,0.0
+BK-1757,2026-11-12,18,Front Desk,374.0,False,None,False,0.0
+BK-1571,2026-11-19,16,Front Desk,374.0,False,None,False,0.0
+BK-1623,2026-11-14,18,Kiosk,98.0,False,Room Upgrade,False,0.0
+BK-1720,2026-11-10,15,Front Desk,356.0,False,None,False,0.0
+BK-1730,2026-11-17,15,Kiosk,55.0,False,Breakfast,False,0.0
+BK-1262,2026-11-30,20,Front Desk,271.0,False,None,False,0.0
+BK-1610,2026-11-26,16,Front Desk,431.0,False,None,False,0.0
+BK-1297,2026-11-24,15,Mobile,69.0,False,Breakfast,False,0.0
+BK-1414,2026-11-01,16,Front Desk,442.0,False,None,False,0.0
+BK-1150,2026-11-26,13,front desk,149.0,False,None,False,0.0
+BK-1799,2026-11-15,11,Front Desk,197.0,False,Breakfast,False,0.0
+BK-1640,2026-11-26,9,Kiosk,66.0,False,Breakfast,False,0.0
+BK-1901,2026-11-22,11,Front Desk,228.0,False,Breakfast,False,0.0
+BK-1550,2026-11-28,11,Kiosk,95.0,False,Room Upgrade,True,55.0
+BK-1802,2026-11-10,4,Front Desk,183.0,False,None,False,0.0
+BK-1488,2026-11-10,15,Front Desk,404.0,False,None,False,0.0
+BK-1710,2026-11-13,4,Mobile,63.0,False,Breakfast,False,0.0
+BK-1147,2026-11-05,20,Front Desk,186.0,False,Late Checkout,False,0.0
+BK-1146,2026-11-27,16,Mobile,67.0,False,Room Upgrade,True,55.0
+BK-1731,2026-11-07,16,Front Desk,408.0,False,None,False,0.0
+BK-1944,2026-11-03,10,Mobile,54.0,False,Breakfast,False,0.0
+BK-1750,2026-11-25,14,Front Desk,246.0,False,None,False,0.0
+BK-1659,2026-11-23,22,Front Desk,284.0,False,None,False,0.0
+BK-1348,2026-11-26,11,Front Desk,248.0,True,None,False,0.0
+BK-1463,2026-11-21,11,Front Desk,267.0,False,Late Checkout,False,0.0
+BK-1325,2026-11-19,15,Front Desk,356.0,False,Late Checkout,False,0.0
+BK-1186,2026-11-15,17,Front Desk,360.0,False,None,False,0.0
+BK-1123,2026-11-28,14,Kiosk,77.0,False,Room Upgrade,True,55.0
+BK-1865,2026-11-30,5,Front Desk,262.0,False,None,False,0.0
+BK-1608,2026-11-03,19,Mobile,76.0,False,None,False,0.0
+BK-1143,2026-11-03,18,Front Desk,319.0,False,None,False,0.0
+BK-1973,2026-11-27,18,Front Desk,271.0,False,None,False,0.0
+BK-1197,2026-11-30,14,Front Desk,191.0,False,None,False,0.0
+BK-1609,2026-11-12,17,Front Desk,344.0,False,None,False,0.0
+BK-1279,2026-11-02,16,Front Desk,413.0,False,None,False,0.0
+BK-1293,2026-11-23,12,Mobile,46.0,False,Room Upgrade,True,55.0
+BK-1400,2026-11-09,19,Mobile,42.0,False,Late Checkout,True,30.0
+BK-1122,2026-11-28,15,Front Desk,264.0,False,None,False,0.0
+BK-1183,2026-11-27,20,Front Desk,234.0,False,Late Checkout,False,0.0
+BK-1202,2026-11-15,14,Front Desk,223.0,False,Room Upgrade,False,0.0
+BK-1438,2026-11-01,12,Mobile,59.0,False,Late Checkout,False,0.0
+BK-1246,2026-11-27,14,Kiosk,81.0,False,Room Upgrade,False,0.0
+BK-1415,2026-11-16,11,Kiosk,94.0,False,Breakfast,False,0.0
+BK-1787,2026-11-10,22,Mobile,48.0,False,None,False,0.0
+BK-1945,2026-11-29,15,Mobile,61.0,False,Late Checkout,True,30.0
+BK-1918,2026-11-26,20,Front Desk,301.0,True,None,False,0.0
+BK-1863,2026-11-13,11,Front Desk,213.0,False,Late Checkout,True,30.0
+BK-1899,2026-11-01,13,Front Desk,231.0,False,None,False,0.0
+BK-1129,2026-11-13,12,Front Desk,144.0,False,None,False,0.0
+BK-1637,2026-11-30,16,Front Desk,293.0,False,None,False,0.0
+BK-1402,2026-11-01,15,Front Desk,314.0,False,None,False,0.0
+BK-1809,2026-11-14,14,Kiosk,40.0,False,Breakfast,False,0.0
+BK-1781,2026-11-23,8,front desk,221.0,False,None,False,0.0
+BK-1735,2026-11-05,17,Front Desk,381.0,False,Breakfast,False,0.0
+BK-1925,2026-11-18,9,Kiosk,53.0,False,Room Upgrade,False,0.0
+BK-1219,2026-11-28,16,Mobile,41.0,False,Late Checkout,False,0.0
+BK-1641,2026-11-10,17,Kiosk,60.0,False,Breakfast,False,0.0
+BK-1927,2026-11-28,23,Kiosk,92.0,False,Room Upgrade,False,0.0
+BK-1896,2026-11-17,16,Front Desk,363.0,False,None,False,0.0
+BK-1956,2026-11-18,8,Front Desk,265.0,False,Room Upgrade,False,0.0
+BK-1932,2026-11-22,17,Front Desk,415.0,False,Room Upgrade,False,0.0
+BK-1624,2026-11-30,10,Kiosk,64.0,False,Room Upgrade,False,0.0
+BK-1850,2026-11-13,10,Kiosk,76.0,False,Room Upgrade,True,55.0
+BK-1923,2026-11-26,14,Mobile,57.0,False,Breakfast,False,0.0
+BK-1386,2026-11-16,17,Front Desk,295.0,False,None,False,0.0
+BK-1987,2026-11-17,15,Mobile,61.0,False,Late Checkout,True,30.0
+BK-1509,2026-11-26,12,Front Desk,221.0,False,Breakfast,False,0.0
+BK-1267,2026-11-30,14,Front Desk,120.0,False,None,False,0.0
+BK-1960,2026-11-23,15,Mobile,52.0,False,Room Upgrade,True,55.0
+BK-1441,2026-11-29,15,Mobile,50.0,False,Room Upgrade,False,0.0
+BK-1496,2026-11-22,10,Mobile,62.0,False,Late Checkout,True,30.0
+BK-1112,2026-11-08,15,Kiosk,94.0,False,Room Upgrade,False,0.0
+BK-1691,2026-11-18,22,Front Desk,220.0,False,Late Checkout,False,0.0
+BK-1232,2026-11-30,18,Front Desk,359.0,False,Late Checkout,False,0.0
+BK-1881,2026-11-21,15,Front Desk,349.0,False,Breakfast,False,0.0
+BK-1607,2026-11-23,12,Front Desk,215.0,False,None,False,0.0
+BK-1671,2026-11-01,13,Front Desk,297.0,False,None,False,0.0
+BK-1373,2026-11-24,16,Front Desk ,312.0,False,Room Upgrade,False,
+BK-1996,2026-11-05,13,Front Desk,170.0,False,None,False,0.0
+BK-1854,2026-11-26,8,Front Desk,219.0,False,Late Checkout,False,0.0
+BK-1233,2026-11-01,9,Front Desk,221.0,False,None,False,0.0
+BK-1796,2026-11-11,23,Kiosk,95.0,False,Breakfast,True,22.0
+BK-1676,2026-11-12,17,Mobile,49.0,False,Room Upgrade,False,0.0
+BK-1317,2026-11-03,11,Mobile,65.0,False,Breakfast,False,0.0
+BK-1648,2026-11-26,20,Mobile,58.0,False,Late Checkout,True,30.0
+BK-1410,2026-11-08,19,Front Desk,237.0,False,None,False,0.0
+BK-1910,2026-11-16,18,Front Desk,378.0,False,None,False,0.0
+BK-1709,2026-11-18,10,Front Desk,218.0,False,Late Checkout,False,0.0
+BK-1358,2026-11-12,11,Kiosk,58.0,False,Breakfast,False,0.0
+BK-1258,2026-11-24,19,Front Desk,262.0,False,Late Checkout,False,0.0
+BK-1744,2026-11-30,16,Front Desk,306.0,False,Late Checkout,False,0.0
+BK-1627,2026-11-12,11,Front Desk,235.0,False,None,False,0.0
+BK-1632,2026-11-21,13,Front Desk,271.0,False,None,False,0.0
+BK-1282,2026-11-23,13,Front Desk,202.0,False,None,False,0.0
+BK-1376,2026-11-20,14,Front Desk,212.0,False,None,False,0.0
+BK-1384,2026-11-30,15,Front Desk,436.0,False,Breakfast,True,22.0
+BK-1224,2026-11-30,13,Mobile,63.0,False,None,False,0.0
+BK-1968,2026-11-11,14,Front Desk,249.0,False,None,False,0.0
+BK-1826,2026-11-01,16,Front Desk,345.0,False,Late Checkout,False,0.0
+BK-1472,2026-11-03,15,Front Desk,405.0,False,None,False,0.0
+BK-1347,2026-11-16,17,Front Desk,305.0,False,None,False,0.0
+BK-1505,2026-11-25,13,Front Desk,174.0,False,Room Upgrade,False,0.0
+BK-1639,2026-11-23,17,Front Desk,411.0,False,None,False,0.0
+BK-1740,2026-11-23,22,Front Desk,261.0,False,None,False,0.0
+BK-1797,2026-11-11,22,Front Desk,251.0,False,Late Checkout,False,0.0
+BK-1941,2026-11-29,17,Front Desk,296.0,False,None,False,0.0
+BK-1917,2026-11-08,4,Kiosk,73.0,False,Late Checkout,True,30.0
+BK-1619,2026-11-05,10,Front Desk,265.0,False,None,False,0.0
+BK-1867,2026-11-28,16,Kiosk,81.0,False,Breakfast,False,0.0
+BK-1912,2026-11-06,16,Front Desk,401.0,False,Room Upgrade,False,0.0
+BK-1645,2026-11-02,16,Front Desk,351.0,False,None,False,0.0
+BK-1858,2026-11-29,18,Front Desk,382.0,False,None,False,0.0
+BK-1556,2026-11-06,15,Front Desk,416.0,False,None,False,0.0
+BK-1972,2026-11-22,17,Mobile,64.0,False,Late Checkout,False,0.0
+BK-1577,2026-11-23,16,Kiosk,88.0,False,Late Checkout,True,30.0
+BK-1795,2026-11-29,12,Kiosk,73.0,False,Breakfast,False,0.0
+BK-1085,2026-11-18,14,Kiosk,76.0,False,Breakfast,False,0.0
+BK-1242,2026-11-03,16,Mobile,56.0,False,None,False,0.0
+BK-1698,2026-11-26,14,Kiosk,95.0,False,Breakfast,False,0.0
+BK-1159,2026-11-16,13,Front Desk,238.0,False,Breakfast,False,0.0
+BK-1524,2026-11-28,22,Front Desk,224.0,False,None,False,0.0
+BK-1035,2026-11-12,14,Kiosk,73.0,False,Room Upgrade,False,0.0
+BK-1540,2026-11-10,16,Front Desk,282.0,False,None,False,0.0
+BK-1170,2026-11-03,18,Front Desk,378.0,False,None,False,0.0
+BK-1654,2026-11-13,15, Mobile,66.0,False,Breakfast,False,0.0
+BK-1902,2026-11-22,16,Front Desk,374.0,False,Late Checkout,True,30.0
+BK-1869,2026-11-25,18,Front Desk,398.0,False,None,False,0.0
+BK-1859,2026-11-09,14,Front Desk,259.0,False,None,False,0.0
+BK-1965,2026-11-18,3,Kiosk,68.0,False,Breakfast,True,22.0
+BK-1733,2026-11-23,16,Front Desk,304.0,False,None,False,0.0
+BK-1095,2026-11-29,15,Kiosk,75.0,False,Breakfast,True,22.0
+BK-1563,2026-11-08,7,Mobile,46.0,False,None,False,0.0
+BK-1240,2026-11-13,17,Front Desk,374.0,False,Room Upgrade,False,0.0
+BK-1742,2026-11-03,15,Front Desk,407.0,False,None,False,0.0
+BK-1574,2026-11-19,12,Front Desk,321.0,False,None,False,0.0
+BK-1690,2026-11-19,13,Kiosk,74.0,False,Room Upgrade,True,55.0
+BK-1460,2026-11-29,10,Front Desk,184.0,False,Room Upgrade,False,0.0
+BK-1553,2026-11-05,20,Kiosk,91.0,False,Room Upgrade,False,0.0
+BK-1890,2026-11-19,21,Mobile,84.0,False,Late Checkout,True,30.0
+BK-1206,2026-11-13,15,Front Desk,369.0,False,Late Checkout,False,0.0
+BK-1392,2026-11-18,12,Front Desk,220.0,False,None,False,0.0
+BK-1794,2026-11-23,17,Front Desk,255.0,False,None,False,0.0
+BK-1397,2026-11-03,11,Kiosk,66.0,False,Breakfast,False,0.0
+BK-1766,2026-11-20,15,Front Desk,376.0,False,None,False,0.0
+BK-1636,2026-11-30,12,Mobile,54.0,False,None,False,0.0
+BK-1217,2026-11-21,10,Mobile,69.0,False,Room Upgrade,True,55.0
+BK-1004,2026-11-11,16,Front Desk,392.0,False,None,False,0.0
+BK-1768,2026-11-26,19,Front Desk,288.0,False,None,False,0.0
+BK-1642,2026-11-22,15,Front Desk,318.0,False,Breakfast,False,0.0
+BK-1909,2026-11-10,16,Front Desk,326.0,False,None,False,0.0
+BK-1612,2026-11-19,18,Mobile,52.0,False,Breakfast,False,0.0
+BK-1738,2026-11-23,9,Kiosk,89.0,False,Room Upgrade,False,0.0
+BK-1546,2026-11-05,19,mobile,56.0,False,Breakfast,False,0.0
+BK-1725,2026-11-17,13,Mobile,53.0,False,Breakfast,False,0.0
+BK-1683,2026-11-12,21,Kiosk,85.0,False,Room Upgrade,True,55.0
+BK-1098,2026-11-12,14,Front Desk,184.0,False,None,False,0.0
+BK-1804,2026-11-12,15,Front Desk,313.0,False,Breakfast,False,0.0
+BK-1727,2026-11-16,1,Kiosk,56.0,False,Late Checkout,True,30.0
+BK-1573,2026-11-24,18,Front Desk,318.0,False,Breakfast,False,0.0
+BK-1406,2026-11-21,18,Kiosk,89.0,False,Room Upgrade,True,55.0
+BK-1502,2026-11-26,13,Front Desk,200.0,False,Breakfast,False,0.0
+BK-1047,2026-11-15,16,Mobile,57.0,False,None,False,0.0
+BK-1032,2026-11-26,14,Front Desk,229.0,False,None,False,0.0
+BK-1779,2026-11-04,15,Front Desk,347.0,False,Room Upgrade,False,0.0
+BK-1839,2026-11-12,14,Front Desk,275.0,False,Breakfast,False,0.0
+BK-1200,2026-11-07,18,Front Desk,363.0,False,None,False,0.0
+BK-1134,2026-11-24,19,Mobile,79.0,False,Late Checkout,False,0.0
+BK-1027,2026-11-02,14,Mobile,46.0,False,Room Upgrade,False,0.0
+BK-1892,2026-11-25,18,Mobile,55.0,False,Breakfast,False,0.0
+BK-1230,2026-11-25,19,Front Desk,234.0,False,None,False,0.0
+BK-1489,2026-11-02,18,Kiosk,75.0,False,Breakfast,True,22.0
+BK-1772,2026-11-05,18,Front Desk,379.0,False,None,False,0.0
+BK-1378,2026-11-17,14,Kiosk,102.0,False,Room Upgrade,False,0.0
+BK-1288,2026-11-02,19,Front Desk,268.0,False,None,False,0.0
+BK-1418,2026-11-19,14,Mobile,36.0,False,Breakfast,True,22.0
+BK-1674,2026-11-11,15,Mobile,51.0,False,Breakfast,False,0.0
+BK-1391,2026-11-29,16,Kiosk,67.0,False,Breakfast,True,22.0
+BK-1592,2026-11-02,12,Front Desk,229.0,False,None,False,0.0
+BK-1498,2026-11-07,16,Front Desk,367.0,False,None,False,0.0
+BK-1138,2026-11-24,22,Front Desk,245.0,True,None,False,0.0
+BK-1062,2026-11-04,5,Mobile,47.0,False,Late Checkout,False,0.0
+BK-1471,2026-11-01,12,Front Desk,251.0,False,Breakfast,False,0.0
+BK-1647,2026-11-10,9,Kiosk,75.0,False,Late Checkout,False,0.0
+BK-1128,2026-11-15,10,Mobile,64.0,False,Breakfast,True,22.0
+BK-1991,2026-11-03,18,Front Desk,355.0,False,None,False,0.0
+BK-1520,2026-11-12,14,Front Desk,257.0,False,Breakfast,False,0.0
+BK-1838,2026-11-29,19,Front Desk,156.0,False,Late Checkout,False,0.0
+BK-1977,2026-11-01,11,Kiosk,60.0,False,None,False,0.0
+BK-1064,2026-11-28,13,Front Desk,278.0,False,None,False,0.0
+BK-1812,2026-11-10,5,Front Desk,285.0,False,Room Upgrade,False,0.0
+BK-1014,2026-11-24,18,Kiosk,77.0,False,Late Checkout,True,30.0
+BK-1156,2026-11-12,12,Front Desk,307.0,False,None,False,0.0
+BK-1040,2026-11-10,20,Kiosk,62.0,False,Late Checkout,False,0.0
+BK-1492,2026-11-08,18,Kiosk,101.0,False,Late Checkout,False,0.0
+BK-1379,2026-11-08,13,Mobile,47.0,False,Late Checkout,True,30.0
+BK-1187,2026-11-26,15,Kiosk,51.0,False,Late Checkout,True,30.0
+BK-1763,2026-11-07,4,Mobile,58.0,False,Room Upgrade,False,0.0
+BK-1216,2026-11-25,13,Front Desk,296.0,False,None,False,0.0
+BK-1791,2026-11-26,16,Kiosk,80.0,False,Late Checkout,False,0.0
+BK-1052,2026-11-20,10,Kiosk,79.0,False,Late Checkout,False,0.0
+BK-1878,2026-11-13,20,Mobile,54.0,False,Room Upgrade,False,0.0
+BK-1337,2026-11-28,3,Kiosk,76.0,False,Room Upgrade,False,0.0
+BK-1748,2026-11-20,15,Front Desk,269.0,False,None,False,0.0
+BK-1719,2026-11-04,11,Front Desk,304.0,False,Late Checkout,False,0.0
+BK-1724,2026-11-03,17,KIOSK,83.0,False,Room Upgrade,False,0.0
+BK-1295,2026-11-23,10,Kiosk,87.0,False,None,False,0.0
+BK-1701,2026-11-30,21,Front Desk,321.0,False,None,False,0.0
+BK-1251,2026-11-19,15,Front Desk,327.0,False,None,False,0.0
+BK-1726,2026-11-03,15,FRONT DESK,360.0,False,None,False,0.0
+BK-1461,2026-11-17,21,Front Desk,248.0,False,None,False,0.0
+BK-1455,2026-11-03,13,Kiosk,70.0,False,Breakfast,False,0.0
+BK-1076,2026-11-07,8,Front Desk,231.0,False,None,False,0.0
+BK-1815,2026-11-27,14,Kiosk,87.0,False,Room Upgrade,False,0.0
+BK-1862,2026-11-03,16,Kiosk,65.0,False,Late Checkout,False,
+BK-1269,2026-11-02,20,Kiosk,55.0,False,Room Upgrade,False,0.0
+BK-1201,2026-11-13,14,Front Desk,253.0,False,None,False,0.0
+BK-1161,2026-11-23,10,Mobile,56.0,False,Late Checkout,False,0.0
+BK-1555,2026-11-04,16,Front Desk,289.0,False,None,False,0.0
+BK-1729,2026-11-18,14,Kiosk,91.0,False,Room Upgrade,False,0.0
+BK-1401,2026-11-04,9,Front Desk,174.0,False,None,False,0.0
+BK-1702,2026-11-02,11,Front Desk,279.0,False,None,False,0.0
+BK-1476,2026-11-22,5,Front Desk,326.0,False,None,False,0.0
+BK-1821,2026-11-06,13,Front Desk,237.0,False,Breakfast,False,0.0
+BK-1771,2026-11-21,13,Front Desk,221.0,False,None,False,0.0
+BK-1105,2026-11-15,12,Front Desk,324.0,True,None,False,0.0
+BK-1565,2026-11-16,19,Front Desk,208.0,False,Breakfast,True,22.0
+BK-1389,2026-11-03,12,Kiosk,68.0,True,Room Upgrade,False,0.0
+BK-1001,2026-11-20,15,Front Desk,327.0,False,Late Checkout,False,0.0
+BK-1950,2026-11-15,16,Mobile,65.0,False,Breakfast,False,0.0
+BK-1997,2026-11-10,14,Kiosk,84.0,False,Room Upgrade,False,0.0
+BK-1561,2026-11-03,17,Kiosk,61.0,False,Room Upgrade,False,0.0
+BK-1931,2026-11-27,19,Front Desk,201.0,False,None,False,0.0
+BK-1080,2026-11-15,13,Kiosk,99.0,False,Room Upgrade,False,0.0
+BK-1205,2026-11-04,17,Kiosk,77.0,False,Late Checkout,False,0.0
+BK-1034,2026-11-29,17,Front Desk,275.0,False,None,False,0.0
+BK-1775,2026-11-25,15,Front Desk,350.0,False,None,False,0.0
+BK-1508,2026-11-28,16,Kiosk,91.0,False,Breakfast,False,0.0
+BK-1427,2026-11-19,13,Kiosk,100.0,True,Breakfast,False,0.0
+BK-1454,2026-11-06,16,Front Desk,454.0,False,None,False,0.0
+BK-1366,2026-11-19,15,Front Desk,364.0,False,None,False,0.0
+BK-1091,2026-11-22,5,Front Desk,246.0,False,None,False,0.0
+BK-1339,2026-11-25,17,Kiosk,74.0,False,Room Upgrade,False,0.0
+BK-1897,2026-11-14,10,Mobile,49.0,False,None,False,0.0
+BK-1564,2026-11-20,21,Front Desk,257.0,False,Late Checkout,False,0.0
+BK-1345,2026-11-07,1,Kiosk,82.0,False,Breakfast,False,0.0
+BK-1776,2026-11-20,18,Kiosk,65.0,False,Late Checkout,False,0.0
+BK-1241,2026-11-09,17,Front Desk,368.0,False,Late Checkout,False,0.0
+BK-1013,2026-11-11,15,Mobile,48.0,False,Breakfast,False,0.0
+BK-1315,2026-11-16,11,mobile,65.0,False,Breakfast,True,22.0
+BK-1600,2026-11-01,15,Kiosk,71.0,False,Breakfast,False,0.0
+BK-1387,2026-11-30,14,Kiosk,83.0,False,Room Upgrade,False,0.0
+BK-1273,2026-11-17,22,Kiosk,82.0,False,Breakfast,False,0.0
+BK-1166,2026-11-12,10,Front Desk,254.0,False,None,False,0.0
+BK-1840,2026-11-22,15,Kiosk,62.0,False,Breakfast,False,0.0
+BK-1513,2026-11-13,19,Front Desk,185.0,False,None,False,0.0
+BK-1646,2026-11-20,20,Front Desk,185.0,False,None,False,0.0
+BK-1818,2026-11-05,19,Front Desk,193.0,False,None,False,0.0
+BK-1484,2026-11-22,13,Kiosk,68.0,False,Breakfast,True,22.0
+BK-1995,2026-11-21,17,Front Desk,474.0,False,Late Checkout,False,0.0
+BK-1504,2026-11-18,17,Kiosk,76.0,False,None,False,0.0
+BK-1831,2026-11-25,11,Front Desk,254.0,False,Room Upgrade,False,0.0
+BK-1243,2026-11-07,16,Front Desk,392.0,False,Breakfast,False,0.0
+BK-1566,2026-11-13,20,Kiosk,68.0,False,Room Upgrade,False,0.0
+BK-1875,2026-11-26,12,Front Desk,,False,None,False,0.0
+BK-1562,2026-11-23,14,Front Desk,227.0,False,None,False,0.0
+BK-1967,2026-11-17,14,Front Desk,165.0,False,Breakfast,False,0.0
+BK-1686,2026-11-12,20,Front Desk,286.0,False,Breakfast,False,0.0
+BK-1957,2026-11-27,16,Front Desk,299.0,False,Breakfast,False,0.0
+BK-1189,2026-11-28,10,Front Desk,249.0,False,Late Checkout,True,30.0
+BK-1782,2026-11-16,7,Front Desk,215.0,False,None,False,0.0
+BK-1699,2026-11-10,18,Mobile,63.0,False,Room Upgrade,True,55.0
+BK-1475,2026-11-10,20,Mobile,63.0,False,Late Checkout,False,0.0
+BK-1681,2026-11-10,16,Mobile,51.0,False,Room Upgrade,False,0.0
+BK-1510,2026-11-07,2,Kiosk,65.0,True,Late Checkout,False,0.0
+BK-1058,2026-11-21,15,Kiosk,47.0,False,Room Upgrade,False,0.0
+BK-1474,2026-11-25,22,Front Desk,284.0,False,None,False,0.0
+BK-1560,2026-11-15,11,Kiosk,79.0,False,Late Checkout,True,30.0
+BK-1856,2026-11-28,15,Front Desk,366.0,False,Room Upgrade,False,0.0
+BK-1747,2026-11-30,13,Front Desk,227.0,False,Late Checkout,True,30.0
+BK-1252,2026-11-10,20,Front Desk,179.0,False,Breakfast,True,22.0
+BK-1021,2026-11-21,17, Mobile,55.0,False,Late Checkout,False,0.0
+BK-1313,2026-11-27,7,Front Desk,244.0,False,None,False,0.0
+BK-1459,2026-11-24,19,Mobile,60.0,False,Late Checkout,True,30.0
+BK-1160,2026-11-23,15,Front Desk,390.0,False,Late Checkout,True,30.0
+BK-1276,2026-11-27,20,Front Desk,291.0,False,None,False,0.0
+BK-1955,2026-11-30,12,Kiosk,85.0,False,Breakfast,False,0.0
+BK-1191,2026-11-19,11,Mobile,48.0,False,Room Upgrade,True,55.0
+BK-1385,2026-11-03,19,Kiosk,92.0,False,Breakfast,False,0.0
+BK-1805,2026-11-17,18,Front Desk,359.0,False,None,False,0.0
+BK-1413,2026-11-17,16,Front Desk,10800.0,False,None,False,0.0
+BK-1491,2026-11-17,13,Front Desk,225.0,False,Breakfast,True,22.0
+BK-1343,2026-11-10,12,Kiosk,97.0,False,Late Checkout,False,0.0
+BK-1769,2026-11-15,17,Front Desk,353.0,False,None,False,0.0
+BK-1308,2026-11-16,14,Front Desk,312.0,False,Late Checkout,True,30.0
+BK-1661,2026-11-17,17,Front Desk,326.0,False,None,False,0.0
+BK-1130,2026-11-01,11,Mobile,54.0,False,Late Checkout,False,0.0
+BK-1663,2026-11-27,17,Mobile,63.0,False,Breakfast,False,0.0
+BK-1871,2026-11-01,15,Mobile,41.0,False,Late Checkout,True,30.0
+BK-1099,2026-11-02,15,Front Desk,282.0,False,Late Checkout,True,30.0
+BK-1372,2026-11-22,14,Front Desk,289.0,False,Late Checkout,True,30.0
+BK-1087,2026-11-04,16,Front Desk,418.0,False,None,False,0.0
+BK-1458,2026-11-05,9,Kiosk,81.0,False,Late Checkout,False,0.0
+BK-1330,2026-11-01,11,Front Desk,219.0,False,None,False,0.0
+BK-1214,2026-11-13,20,Front Desk,202.0,False,None,False,0.0
+BK-1466,2026-11-01,17,Front Desk,350.0,False,Breakfast,False,0.0
+BK-1121,2026-11-25,16,Front Desk,282.0,False,None,False,0.0
+BK-1614,2026-11-22,18,Front Desk,375.0,False,Late Checkout,False,0.0
+BK-1020,2026-11-22,3,Front Desk,298.0,False,Late Checkout,False,0.0
+BK-1700,2026-11-26,15,Front Desk,419.0,False,None,False,0.0
+BK-1071,2026-11-02,15,Front Desk,333.0,False,Late Checkout,False,0.0
+BK-1106,2026-11-08,13,Kiosk,71.0,False,Late Checkout,False,0.0
+BK-1270,2026-11-03,20,Front Desk,218.0,False,Late Checkout,False,0.0
+BK-1860,2026-11-07,12,Front Desk,261.0,False,None,False,0.0
+BK-1435,2026-11-01,17,Front Desk,383.0,False,None,False,0.0
+BK-1102,2026-11-04,14,Mobile,50.0,False,Late Checkout,False,0.0
